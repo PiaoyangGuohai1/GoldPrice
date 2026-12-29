@@ -27,7 +27,7 @@ compile_arch() {
     if swiftc -O \
         -target "$target" \
         -o "$output" \
-        Sources/main.swift \
+        Sources/main.swift Sources/Prices.swift \
         -framework Cocoa \
         2>&1; then
         built_binaries+=("$output")
