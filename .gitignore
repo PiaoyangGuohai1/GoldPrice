@@ -1,5 +1,5 @@
 # Build artifacts
-GoldPrice.app/
+JDGold.app/
 .build/
 *.o
 *.d
